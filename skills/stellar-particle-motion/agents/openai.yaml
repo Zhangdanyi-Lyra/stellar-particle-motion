@@ -1,0 +1,4 @@
+interface:
+  display_name: "恒星粒子动效 · Stellar V4"
+  short_description: "生成蓝绿点阵或银白星云交互动效，可调节播放速度、网格和追踪标注"
+  default_prompt: "用 $stellar-particle-motion 生成一个可离线打开的蓝绿点阵恒星，保留流动星云、八圈发光粒子和点击光波。"
